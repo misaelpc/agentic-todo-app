@@ -11,9 +11,15 @@ defmodule AgenticTodoApp.MixProject do
     ]
   end
 
+  def application do
+    [mod: {AgenticTodoApp.Application, []}]
+  end
+
   defp deps do
     [
       {:ash, "~> 3.39"},
+      {:bandit, "~> 1.0"},
+      {:plug, "~> 1.0"},
       {:simple_sat, "~> 0.1 and >= 0.1.1"},
       {:sourceror, "~> 1.8", only: [:dev, :test]}
     ]
